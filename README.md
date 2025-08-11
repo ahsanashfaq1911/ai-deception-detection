@@ -29,7 +29,6 @@ A comprehensive, modular cybersecurity system with behavioral analysis, decoy ge
 
 ## Folder Structure
 
-```
 cybersecurity-system/
 ├── frontend/                 # Next.js frontend
 ├── backend/                  # Python backend
@@ -42,7 +41,6 @@ cybersecurity-system/
 ├── docker/                   # Container configurations
 ├── evaluation/               # Red-team testing tools
 └── docs/                     # Documentation
-```
 
 ## Quick Start
 
